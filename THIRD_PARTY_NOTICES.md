@@ -52,3 +52,11 @@ package license into `Contents/Resources/Legal` beside this notice.
 
 This summary does not replace the license files embedded with a binary
 distribution.
+
+## AnyPS5 progress tooling (source only)
+
+The standalone scripts in [`tools/progress`](tools/progress) adapt parts of
+[AnyPS5's progress tools](https://github.com/boykopovar/AnyPS5/tree/05bf36ff4c9afa763e9fac33a547dad72edc2986/tools)
+and are distributed with their source under
+[GPL-2.0-only](tools/progress/COPYING). They read milestone data and are not
+linked into, called by, or distributed with the Sol app or engine.

@@ -32,6 +32,21 @@ Sol is still early. The Vulkan/MoltenVK backend is the normal way to play;
 SolMetal is published for renderer development and has to be enabled manually.
 Apple Silicon and macOS 15 or later are required.
 
+## Progress
+
+[![SolMetal milestones](Docs/Progress/badge-solmetal.svg)](Docs/Progress/STATUS.md)
+[![Sol project milestones](Docs/Progress/badge-milestones.svg)](Docs/Progress/STATUS.md)
+
+[![Sol progress map showing verified, in-progress, and not-started milestones by component](Docs/Progress/progress.svg)](Docs/Progress/STATUS.md)
+
+[Milestone checklist](Docs/Progress/STATUS.md) · [Progress history](Docs/Progress/#history) · [How to update the tracker](Docs/Progress/)
+
+The map counts the milestones we list, not the percentage of games that run.
+SolMetal's next job is to close the rendering gaps and prove it holds up in
+long play sessions. Vulkan/MoltenVK stays in the app until the direct Metal
+path passes those checks and a Metal-only package passes its dependency audit.
+DLSM is tracked separately and remains off in public builds.
+
 ## Releases
 
 The newest renderer work may be published as a source-only developer preview.
@@ -127,6 +142,7 @@ NativeHost/SolMetal/               experimental direct Metal renderer
 Vendor/                            pinned, buildable engine source
 script/                            build, audit, packaging, and patch tools
 Tests/SolTests/                    Swift regression and boundary tests
+tools/progress/                    Source-only progress tracker; not part of the app
 Docs/                              architecture, development, and research notes
 ```
 
@@ -135,8 +151,7 @@ The engine source is pinned to upstream commit
 integration boundary are documented in
 [Sol Engine architecture](Docs/SOL_ENGINE_ARCHITECTURE.md).
 
-SolMetal stays behind a developer flag while game coverage is being built. Its
-current status and test notes are in [SolMetal](Docs/SOLMETAL.md).
+Renderer setup and testing notes are in [SolMetal](Docs/SOLMETAL.md).
 
 ## DLSM
 
@@ -180,6 +195,7 @@ Sol Cloud never uploads games, keys, firmware, DLC or update packages, caches,
 shaders, logs, security bookmarks, controller identifiers, room credentials,
 or device paths. [Security and capabilities](Docs/SECURITY_MODEL.md) documents
 the exact boundary.
+
 Sol Engine builds on MIT-licensed third-party components. Copyright notices,
 source provenance, and dependency licenses are in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and are embedded in packaged

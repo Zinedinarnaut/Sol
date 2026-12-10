@@ -5,6 +5,7 @@
 .swiftpm/
 .codex/
 .tools/
+/tools/progress/**/__pycache__/
 Vendor/Ryubing/build-native-baseline/
 Vendor/Ryubing/build-native-headless/
 NativeHost/artifacts/

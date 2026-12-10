@@ -6,20 +6,27 @@ comes from a tag on `main`; never upload a local debug app.
 
 ## Version contract
 
-The release version lives in `project.yml`:
+The app version and build number live in `project.yml`:
 
 ```yaml
 MARKETING_VERSION: "0.3.0"
 CURRENT_PROJECT_VERSION: "5"
 ```
 
+For a new downloadable build, increase `MARKETING_VERSION` and
+`CURRENT_PROJECT_VERSION` and run `./script/generate_project.sh`. A source-only
+checkpoint in the same version series leaves these values alone and advances
+the `-preview.<number>` suffix on the tag.
+
 For every release:
 
-1. Increase both values and run `./script/generate_project.sh`.
-2. Add user-facing notes at `Docs/Releases/<version>.md`.
-3. Update `CHANGELOG.md` and any version-specific documentation.
-4. Merge to `main` and wait for every CI job to pass.
-5. Create an annotated `v<version>` tag on that `main` commit and push it.
+1. Add user-facing notes at `Docs/Releases/<version>.md`, using the full tag
+   without the leading `v` as the file name.
+2. Update `CHANGELOG.md` and any version-specific documentation.
+   Set the matching version in the [progress manifest](Progress/milestones.json)
+   and [regenerate the progress assets](Progress/#update-a-milestone).
+3. Merge to `main` and wait for every CI job to pass.
+4. Create an annotated `v<version>` tag on that `main` commit and push it.
 
 The Release workflow rejects a tag whose base version does not match
 `MARKETING_VERSION`, lacks notes, or points outside `main`.
@@ -30,8 +37,8 @@ Use `v<version>-preview.<number>` for a development checkpoint that should be
 reviewable on GitHub but does not need an app download. For example:
 
 ```bash
-git tag -a v0.3.0-preview.1 -m "Sol 0.3.0 Developer Preview 1"
-git push origin v0.3.0-preview.1
+git tag -a v0.3.0-preview.2 -m "Sol 0.3.0 Developer Preview 2"
+git push origin v0.3.0-preview.2
 ```
 
 Add matching notes at `Docs/Releases/<version>-preview.<number>.md`. The release

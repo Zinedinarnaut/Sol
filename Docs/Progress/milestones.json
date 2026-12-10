@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "version": "0.3.0-preview.2",
+  "components": [
+    {
+      "id": "solmetal",
+      "label": "SolMetal",
+      "milestones": [
+        {"id": "metal-surface", "label": "Direct Metal presentation", "status": "verified", "note": "The opt-in renderer presents to the native game surface and supports cropped screenshots.", "evidence": "Docs/SOLMETAL.md#current-support"},
+        {"id": "draw-compute", "label": "Core draw and compute path", "status": "verified", "note": "Common buffer and texture operations, draw and dispatch, and batching are in the source preview.", "evidence": "Docs/SOLMETAL.md#current-support"},
+        {"id": "shader-parity", "label": "Shader and resource binding parity", "status": "in-progress", "note": "SPIR-V to Metal Shading Language works on covered shaders. Finish descriptor arrays and the remaining storage-image shapes and shader stages.", "evidence": "Docs/SOLMETAL.md#current-support"},
+        {"id": "draw-parity", "label": "Advanced draw parity", "status": "in-progress", "note": "Cover uncounted multi-draw, indirect quads and quad strips, transform feedback, and more visibility-query cases.", "evidence": "Docs/SOLMETAL.md#current-support"},
+        {"id": "pipeline-pacing", "label": "Pipeline cache and frame pacing", "status": "in-progress", "note": "Add persistent pipeline caching and compare cold and warm runs for stutters, frame-time tails, and memory growth.", "evidence": "Docs/SOLMETAL.md#performance-work"},
+        {"id": "device-recovery", "label": "GPU failure recovery", "status": "todo", "note": "Prove that a renderer failure exits cleanly and a new game session can start without restarting Sol.", "evidence": "Docs/SOLMETAL.md#promotion-checklist"}
+      ]
+    },
+    {
+      "id": "engine",
+      "label": "Sol Engine",
+      "milestones": [
+        {"id": "bundled-core", "label": "Bundled UI-free runtime", "status": "verified", "note": "The repo contains the engine source, bundled runtime integration, and a versioned native bridge.", "evidence": "Docs/SOL_ENGINE_ARCHITECTURE.md#boundary"},
+        {"id": "repeat-sessions", "label": "Direct Metal session lifecycle", "status": "in-progress", "note": "Verify repeated launch, pause, resume, save, stop, and relaunch without a hang or rising idle memory.", "evidence": "Docs/SOLMETAL_COMPATIBILITY.md#production-matrix"},
+        {"id": "metal-default", "label": "Make SolMetal the default", "status": "todo", "note": "Promote SolMetal only after renderer coverage and the compatibility matrix pass. Vulkan/MoltenVK is still the supported path.", "evidence": "Docs/SOLMETAL.md#promotion-checklist"},
+        {"id": "drop-vulkan", "label": "Remove Vulkan and MoltenVK", "status": "todo", "note": "Ship and audit a package that has no Vulkan or MoltenVK dependency and loads neither at runtime.", "evidence": "Docs/SOLMETAL.md#promotion-checklist"}
+      ]
+    },
+    {
+      "id": "compatibility",
+      "label": "Game compatibility",
+      "milestones": [
+        {"id": "bring-up", "label": "Instrumented game bring-up", "status": "verified", "note": "There are documented short runs and an embedded host that reports which renderer ran. These are smoke tests, not playability results.", "evidence": "Docs/SOLMETAL.md#game-bring-up"},
+        {"id": "visual-matrix", "label": "Visual comparisons in gameplay", "status": "in-progress", "note": "Compare matched saves and effects against the supported renderer across representative titles, not only title screens.", "evidence": "Docs/SOLMETAL_VISUAL_REGRESSION.md"},
+        {"id": "long-play", "label": "Long play sessions on multiple Macs", "status": "todo", "note": "Test sustained gameplay, audio, input, save/load, fullscreen, and frame pacing on representative Apple Silicon hardware.", "evidence": "Docs/SOLMETAL_COMPATIBILITY.md#production-matrix"}
+      ]
+    },
+    {
+      "id": "dlsm",
+      "label": "DLSM",
+      "milestones": [
+        {"id": "metal-library", "label": "Independent Metal and MetalFX library", "status": "verified", "note": "The reconstruction library exists; public builds keep its experimental modes disabled.", "evidence": "Docs/DLSM.md#render-path"},
+        {"id": "spatial", "label": "Spatial stability and GPU-bound benchmarks", "status": "in-progress", "note": "Rule out flicker and pacing regressions, and measure a GPU-bound scene rather than relying on a capped menu benchmark.", "evidence": "Docs/DLSM.md#current-validation-snapshot"},
+        {"id": "temporal", "label": "Reliable temporal reconstruction", "status": "in-progress", "note": "Verify motion, depth, and history resets. Clear visual artifacts and frame-time spikes before enabling it publicly.", "evidence": "Docs/DLSM.md#sol-temporal-v1-validation"},
+        {"id": "frame-generation", "label": "Frame generation without slowing gameplay", "status": "todo", "note": "Require reliable motion, depth, and camera data, then show better output pacing without materially reducing real-frame throughput or worsening latency.", "evidence": "Docs/DLSM.md#frame-generation-gate"}
+      ]
+    },
+    {
+      "id": "app",
+      "label": "Mac app and input",
+      "milestones": [
+        {"id": "library", "label": "Native library and game controls", "status": "verified", "note": "The source preview includes native library, game details, settings, profiles, launch progress, and session controls.", "evidence": "README.md#what-works"},
+        {"id": "content", "label": "Content setup and save migration", "status": "verified", "note": "The supported build has explicit content import, per-game updates and add-ons, and non-destructive migration.", "evidence": "README.md#first-run"},
+        {"id": "input-matrix", "label": "Keyboard and controller acceptance", "status": "in-progress", "note": "Stress rapid input, hot-plugging, window focus changes, and menu-to-game handoff on the real app.", "evidence": "Docs/SOLMETAL_COMPATIBILITY.md#production-matrix"}
+      ]
+    },
+    {
+      "id": "distribution",
+      "label": "Distribution",
+      "milestones": [
+        {"id": "release-pipeline", "label": "Versioned previews and update checks", "status": "verified", "note": "Tagged source previews and checksummed app downloads use separate paths. The updater only offers eligible downloads.", "evidence": "Docs/RELEASING.md#updater-requirements"},
+        {"id": "sandbox", "label": "Sandboxed end-to-end gameplay", "status": "in-progress", "note": "A sandbox audit build exists. Verify setup, content access, launch, save, and relaunch before using it for public builds.", "evidence": "Docs/SECURITY_MODEL.md#sandbox-audit-build"},
+        {"id": "notarization", "label": "Developer ID and notarized updates", "status": "todo", "note": "Sign and notarize a downloadable build, then verify first install and upgrade on a clean Mac.", "evidence": "Docs/RELEASING.md#developer-id-and-notarization"}
+      ]
+    }
+  ]
+}

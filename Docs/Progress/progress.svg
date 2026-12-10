@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-label="Sol progress · 8/23 tracked milestones verified">
+<title>Sol progress · 8/23 tracked milestones verified</title>
+<rect x="0.00" y="0.00" width="1000.00" height="520.00" fill="#0d1117" stroke="#0d1117" stroke-width="0"/>
+<text x="16.00" y="29.00" font-family="sans-serif" font-size="18" fill="#ffffff">Sol progress · 8/23 tracked milestones verified</text>
+<g><title>SolMetal · 2/6 verified</title>
+<rect x="14.00" y="46.00" width="250.61" height="428.00" fill="#1c2330" stroke="#0d1117" stroke-width="0.5"/>
+<text x="22.00" y="68.00" font-family="sans-serif" font-size="17" fill="#ffffff">SolMetal</text>
+<text x="22.00" y="86.00" font-family="sans-serif" font-size="12" fill="#ffffff">2/6 verified</text>
+<g><title>Direct Metal presentation — Verified: The opt-in renderer presents to the native game surface and supports cropped screenshots.</title>
+<rect x="17.00" y="95.00" width="122.30" height="125.33" fill="#238636" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Core draw and compute path — Verified: Common buffer and texture operations, draw and dispatch, and batching are in the source preview.</title>
+<rect x="139.30" y="95.00" width="122.30" height="125.33" fill="#238636" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Shader and resource binding parity — In progress: SPIR-V to Metal Shading Language works on covered shaders. Finish descriptor arrays and the remaining storage-image shapes and shader stages.</title>
+<rect x="17.00" y="220.33" width="122.30" height="125.33" fill="#85550a" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Advanced draw parity — In progress: Cover uncounted multi-draw, indirect quads and quad strips, transform feedback, and more visibility-query cases.</title>
+<rect x="139.30" y="220.33" width="122.30" height="125.33" fill="#85550a" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Pipeline cache and frame pacing — In progress: Add persistent pipeline caching and compare cold and warm runs for stutters, frame-time tails, and memory growth.</title>
+<rect x="17.00" y="345.67" width="122.30" height="125.33" fill="#85550a" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>GPU failure recovery — To do: Prove that a renderer failure exits cleanly and a new game session can start without restarting Sol.</title>
+<rect x="139.30" y="345.67" width="122.30" height="125.33" fill="#495463" stroke="#0d1117" stroke-width="2"/>
+</g>
+</g>
+<g><title>Sol Engine · 1/4 verified</title>
+<rect x="268.61" y="46.00" width="335.48" height="212.00" fill="#1c2330" stroke="#0d1117" stroke-width="0.5"/>
+<text x="276.61" y="68.00" font-family="sans-serif" font-size="17" fill="#ffffff">Sol Engine</text>
+<text x="276.61" y="86.00" font-family="sans-serif" font-size="12" fill="#ffffff">1/4 verified</text>
+<g><title>Bundled UI-free runtime — Verified: The repo contains the engine source, bundled runtime integration, and a versioned native bridge.</title>
+<rect x="271.61" y="95.00" width="82.37" height="160.00" fill="#238636" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Direct Metal session lifecycle — In progress: Verify repeated launch, pause, resume, save, stop, and relaunch without a hang or rising idle memory.</title>
+<rect x="353.98" y="95.00" width="82.37" height="160.00" fill="#85550a" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Make SolMetal the default — To do: Promote SolMetal only after renderer coverage and the compatibility matrix pass. Vulkan/MoltenVK is still the supported path.</title>
+<rect x="436.35" y="95.00" width="82.37" height="160.00" fill="#495463" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Remove Vulkan and MoltenVK — To do: Ship and audit a package that has no Vulkan or MoltenVK dependency and loads neither at runtime.</title>
+<rect x="518.72" y="95.00" width="82.37" height="160.00" fill="#495463" stroke="#0d1117" stroke-width="2"/>
+</g>
+</g>
+<g><title>DLSM · 1/4 verified</title>
+<rect x="268.61" y="262.00" width="335.48" height="212.00" fill="#1c2330" stroke="#0d1117" stroke-width="0.5"/>
+<text x="276.61" y="284.00" font-family="sans-serif" font-size="17" fill="#ffffff">DLSM</text>
+<text x="276.61" y="302.00" font-family="sans-serif" font-size="12" fill="#ffffff">1/4 verified</text>
+<g><title>Independent Metal and MetalFX library — Verified: The reconstruction library exists; public builds keep its experimental modes disabled.</title>
+<rect x="271.61" y="311.00" width="82.37" height="160.00" fill="#238636" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Spatial stability and GPU-bound benchmarks — In progress: Rule out flicker and pacing regressions, and measure a GPU-bound scene rather than relying on a capped menu benchmark.</title>
+<rect x="353.98" y="311.00" width="82.37" height="160.00" fill="#85550a" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Reliable temporal reconstruction — In progress: Verify motion, depth, and history resets. Clear visual artifacts and frame-time spikes before enabling it publicly.</title>
+<rect x="436.35" y="311.00" width="82.37" height="160.00" fill="#85550a" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Frame generation without slowing gameplay — To do: Require reliable motion, depth, and camera data, then show better output pacing without materially reducing real-frame throughput or worsening latency.</title>
+<rect x="518.72" y="311.00" width="82.37" height="160.00" fill="#495463" stroke="#0d1117" stroke-width="2"/>
+</g>
+</g>
+<g><title>Game compatibility · 1/3 verified</title>
+<rect x="608.09" y="46.00" width="186.96" height="284.00" fill="#1c2330" stroke="#0d1117" stroke-width="0.5"/>
+<text x="616.09" y="68.00" font-family="sans-serif" font-size="15" fill="#ffffff">Game compatibility</text>
+<text x="616.09" y="86.00" font-family="sans-serif" font-size="12" fill="#ffffff">1/3 verified</text>
+<g><title>Instrumented game bring-up — Verified: There are documented short runs and an embedded host that reports which renderer ran. These are smoke tests, not playability results.</title>
+<rect x="611.09" y="95.00" width="90.48" height="116.00" fill="#238636" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Visual comparisons in gameplay — In progress: Compare matched saves and effects against the supported renderer across representative titles, not only title screens.</title>
+<rect x="701.57" y="95.00" width="90.48" height="116.00" fill="#85550a" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Long play sessions on multiple Macs — To do: Test sustained gameplay, audio, input, save/load, fullscreen, and frame pacing on representative Apple Silicon hardware.</title>
+<rect x="611.09" y="211.00" width="180.96" height="116.00" fill="#495463" stroke="#0d1117" stroke-width="2"/>
+</g>
+</g>
+<g><title>Mac app and input · 2/3 verified</title>
+<rect x="799.04" y="46.00" width="186.96" height="284.00" fill="#1c2330" stroke="#0d1117" stroke-width="0.5"/>
+<text x="807.04" y="68.00" font-family="sans-serif" font-size="16" fill="#ffffff">Mac app and input</text>
+<text x="807.04" y="86.00" font-family="sans-serif" font-size="12" fill="#ffffff">2/3 verified</text>
+<g><title>Native library and game controls — Verified: The source preview includes native library, game details, settings, profiles, launch progress, and session controls.</title>
+<rect x="802.04" y="95.00" width="90.48" height="116.00" fill="#238636" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Content setup and save migration — Verified: The supported build has explicit content import, per-game updates and add-ons, and non-destructive migration.</title>
+<rect x="892.52" y="95.00" width="90.48" height="116.00" fill="#238636" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Keyboard and controller acceptance — In progress: Stress rapid input, hot-plugging, window focus changes, and menu-to-game handoff on the real app.</title>
+<rect x="802.04" y="211.00" width="180.96" height="116.00" fill="#85550a" stroke="#0d1117" stroke-width="2"/>
+</g>
+</g>
+<g><title>Distribution · 1/3 verified</title>
+<rect x="608.09" y="334.00" width="377.91" height="140.00" fill="#1c2330" stroke="#0d1117" stroke-width="0.5"/>
+<text x="616.09" y="356.00" font-family="sans-serif" font-size="17" fill="#ffffff">Distribution</text>
+<text x="616.09" y="374.00" font-family="sans-serif" font-size="12" fill="#ffffff">1/3 verified</text>
+<g><title>Versioned previews and update checks — Verified: Tagged source previews and checksummed app downloads use separate paths. The updater only offers eligible downloads.</title>
+<rect x="611.09" y="383.00" width="123.97" height="88.00" fill="#238636" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Sandboxed end-to-end gameplay — In progress: A sandbox audit build exists. Verify setup, content access, launch, save, and relaunch before using it for public builds.</title>
+<rect x="735.06" y="383.00" width="123.97" height="88.00" fill="#85550a" stroke="#0d1117" stroke-width="2"/>
+</g>
+<g><title>Developer ID and notarized updates — To do: Sign and notarize a downloadable build, then verify first install and upgrade on a clean Mac.</title>
+<rect x="859.03" y="383.00" width="123.97" height="88.00" fill="#495463" stroke="#0d1117" stroke-width="2"/>
+</g>
+</g>
+<rect x="16.00" y="494.00" width="13.00" height="13.00" fill="#238636" stroke="#0d1117" stroke-width="0"/>
+<text x="36.00" y="505.00" font-family="sans-serif" font-size="13" fill="#ffffff">Verified</text>
+<rect x="141.00" y="494.00" width="13.00" height="13.00" fill="#85550a" stroke="#0d1117" stroke-width="0"/>
+<text x="161.00" y="505.00" font-family="sans-serif" font-size="13" fill="#ffffff">In progress</text>
+<rect x="266.00" y="494.00" width="13.00" height="13.00" fill="#495463" stroke="#0d1117" stroke-width="0"/>
+<text x="286.00" y="505.00" font-family="sans-serif" font-size="13" fill="#ffffff">To do</text>
+</svg>

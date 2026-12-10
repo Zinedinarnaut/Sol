@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.0-preview.2 — 2026-12-11
+
+- Added a progress map to the README and a component-by-component roadmap
+  covering SolMetal, Sol Engine, DLSM, and the native app.
+- Added local reports for milestone changes between Git refs, progress history,
+  and proposed branches. The map tracks roadmap entries, not game compatibility.
+- Published this as a source-only checkpoint. It does not change the app or
+  the renderer, and there is no new DMG.
+
 ## 0.3.0-preview.1 — 2026-08-26
 
 - Added the first end-to-end SolMetal renderer path, including native Metal
